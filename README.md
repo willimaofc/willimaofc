@@ -150,6 +150,18 @@ SIEM, análise de tráfego de rede e testes de segurança em ambientes autorizad
   </tr>
 </table>
 
+### Credenciais digitais vigentes — Credly
+
+<!-- CREDLY:START -->
+<table>
+<tr><td width="33%" align="center" valign="top"><a href="https://www.credly.com/users/wilton-lima.8c477e15/badges/credly"><strong>EDR Basic Course</strong></a><br/>Acronis<br/><sub>Válida até 03/12/2027</sub></td><td width="33%" align="center" valign="top"><a href="https://www.credly.com/users/wilton-lima.8c477e15/badges/credly"><strong>Cloud Tech Professional Microsoft 365</strong></a><br/>Acronis<br/><sub>Válida até 10/07/2027</sub></td></tr>
+</table>
+
+*Últimos dados disponíveis; verificação online pendente.*
+<!-- CREDLY:END -->
+
+[Ver meu perfil na Credly](https://www.credly.com/users/wilton-lima.8c477e15/badges/credly)
+
 ### Qualificações complementares
 
 - Cybersecurity Hacker Skills — FIAP
