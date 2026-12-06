@@ -124,12 +124,20 @@ SIEM, network traffic analysis and security testing in authorized environments.
 
 ## Education and certifications
 
-- **Degree in Cyber Defense** — FIAP (2023–2024)
-
 <table>
   <tr>
     <td width="145" align="center" valign="middle">
-      <a href="https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/">
+      <a href="https://www.fiap.com.br/"><img src="https://www.fiap.com.br/svg/fiap.svg" width="120" alt="FIAP"/></a>
+    </td>
+    <td valign="middle">
+      <strong>Degree in Cyber Defense</strong><br/>
+      FIAP · 2023–2024<br/>
+      Completed
+    </td>
+  </tr>
+  <tr>
+    <td width="145" align="center" valign="middle">
+      <a href="https://learn.microsoft.com/pt-br/users/wiltonlima/credentials/427a9842d22e8d2c">
         <img src="https://images.credly.com/images/02faaa2c-3967-467a-b015-c0747b880faf/blob" width="120" alt="Microsoft Certified: Azure Fundamentals — official badge"/>
       </a>
     </td>
@@ -137,7 +145,7 @@ SIEM, network traffic analysis and security testing in authorized environments.
       <strong>Microsoft Certified: Azure Fundamentals</strong><br/>
       <code>AZ-900</code> · Microsoft<br/>
       Earned certification<br/>
-      <a href="https://www.credly.com/org/microsoft-certification/badge/microsoft-certified-azure-fundamentals.1">Official badge information</a>
+      <a href="https://learn.microsoft.com/pt-br/users/wiltonlima/credentials/427a9842d22e8d2c">Verify my credential on Microsoft Learn</a>
     </td>
   </tr>
 </table>
@@ -175,14 +183,25 @@ Labs are conducted in personal or authorized environments. I do not share corpor
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=willimaofc&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;title_color=38BDF8&amp;icon_color=38BDF8" alt="GitHub statistics"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=willimaofc&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true&amp;title_color=38BDF8" alt="Repository languages"/>
+<a href="https://github.com/willimaofc?tab=repositories"><img src="./assets/github-stats.svg" width="100%" alt="Public GitHub repository statistics"/></a>
+
+[View contribution activity on GitHub](https://github.com/willimaofc#year-link)
 
 </div>
 
 ## Contact
 
-[Portfolio](https://wiltonlima.de) · [LinkedIn](https://linkedin.com/in/wil-limaofc) · [Email](mailto:contato@wiltonlima.de) · [Instagram](https://instagram.com/zx.offsec) · [TryHackMe](https://tryhackme.com/p/zx.offsec)
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="100"><a href="https://wiltonlima.de"><img src="./assets/icons/website.svg" width="38" height="38" alt="Portfolio"/><br/>Portfolio</a></td>
+      <td align="center" width="100"><a href="https://linkedin.com/in/wil-limaofc"><img src="./assets/icons/linkedin.svg" width="38" height="38" alt="LinkedIn"/><br/>LinkedIn</a></td>
+      <td align="center" width="100"><a href="mailto:contato@wiltonlima.de"><img src="./assets/icons/email.svg" width="38" height="38" alt="Email"/><br/>Email</a></td>
+      <td align="center" width="100"><a href="https://instagram.com/zx.offsec"><img src="./assets/icons/instagram.svg" width="38" height="38" alt="Instagram"/><br/>Instagram</a></td>
+      <td align="center" width="100"><a href="https://tryhackme.com/p/zx.offsec"><img src="./assets/icons/tryhackme.svg" width="38" height="38" alt="TryHackMe"/><br/>TryHackMe</a></td>
+    </tr>
+  </table>
+</div>
 
 <div align="center">
 
