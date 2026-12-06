@@ -154,10 +154,8 @@ SIEM, network traffic analysis and security testing in authorized environments.
 
 <!-- CREDLY:START -->
 <table>
-<tr><td width="33%" align="center" valign="top"><a href="https://www.credly.com/users/wilton-lima.8c477e15/badges/credly"><strong>EDR Basic Course</strong></a><br/>Acronis<br/><sub>Valid until 03/12/2027</sub></td><td width="33%" align="center" valign="top"><a href="https://www.credly.com/users/wilton-lima.8c477e15/badges/credly"><strong>Cloud Tech Professional Microsoft 365</strong></a><br/>Acronis<br/><sub>Valid until 10/07/2027</sub></td></tr>
+<tr><td width="33%" align="center" valign="top"><a href="https://www.credly.com/badges/3d0956c5-73a3-492b-9826-4214e7be6e61/public_url"><img src="https://images.credly.com/images/cd20e3f8-a3a7-4d1c-80fb-b84c256c5c8b/blob" width="105" alt="Cloud Tech Professional Microsoft 365"/><br/><strong>Cloud Tech Professional Microsoft 365</strong></a><br/>Acronis<br/><sub>Valid until 10/07/2027</sub></td><td width="33%" align="center" valign="top"><a href="https://www.credly.com/badges/697e9a8d-8f18-4e0d-9554-bc021e2eda28/public_url"><img src="https://images.credly.com/images/4b3e5fe7-38d7-4f19-aece-e27487803192/blob" width="105" alt="EDR Basic Course"/><br/><strong>EDR Basic Course</strong></a><br/>Acronis<br/><sub>Valid until 03/12/2027</sub></td></tr>
 </table>
-
-*Last available data; live verification pending.*
 <!-- CREDLY:END -->
 
 [View my Credly profile](https://www.credly.com/users/wilton-lima.8c477e15/badges/credly)
