@@ -1,0 +1,191 @@
+<div align="center">
+
+<img src="./assets/banner.svg" alt="Wilton Lima | Cybersecurity, SecOps, IAM & Automation" width="100%"/>
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=38BDF8)](https://wiltonlima.de)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge)](https://linkedin.com/in/wil-limaofc)
+[![Email](https://img.shields.io/badge/Email-0D1117?style=for-the-badge)](mailto:contato@wiltonlima.de)
+
+[Português](./README.md) · **English**
+
+</div>
+
+## About me
+
+I'm **Wilton Lima**, an IT professional with a degree in **Cyber Defense from FIAP** and experience in corporate technical support, security operations and Microsoft environments.
+
+My work involves identity and access management, security alert investigation and handling, endpoint protection and administrative task automation.
+
+My career focus is **Cybersecurity, Security Operations (SOC/SecOps), IAM and Microsoft Security**. I use GitHub to share personal projects, labs and technical documentation.
+
+## Professional experience
+
+**Level 1 Technical Support Analyst | InfoSIC Tecnologia**  
+September 2025 – Present
+
+- **Security Operations:** Microsoft Defender alert investigation and Acronis EDR threat handling, including device isolation and quarantine.
+- **IAM:** user, group, permission and access request administration using Active Directory and Microsoft Entra ID.
+- **Microsoft 365:** Exchange Online, SharePoint Online, OneDrive, license and security policy administration.
+- **Vulnerability & Patch Management:** vulnerability identification and update tracking.
+- **Automation:** development and maintenance of PowerShell scripts for administrative tasks.
+- **IT Operations:** ticket logging, prioritization, documentation, troubleshooting and SLA tracking.
+
+## Technologies and knowledge
+
+Technologies and practices used in corporate environments, with supporting knowledge and personal labs identified separately.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>01 / Security Operations &amp; EDR</h3>
+      <p>Alert triage and investigation, endpoint isolation and quarantine.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Microsoft_Defender-0369A1?style=flat-square" alt="Microsoft Defender"/>
+        <img src="https://img.shields.io/badge/Acronis_EDR-0369A1?style=flat-square" alt="Acronis EDR"/>
+        <img src="https://img.shields.io/badge/Acronis_Cyber_Protect_Cloud-0369A1?style=flat-square" alt="Acronis Cyber Protect Cloud"/>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>02 / Identity &amp; Access Management</h3>
+      <p>Provisioning, groups, permissions and identity lifecycle.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Active_Directory-075985?style=flat-square" alt="Active Directory"/>
+        <img src="https://img.shields.io/badge/Microsoft_Entra_ID-075985?style=flat-square" alt="Microsoft Entra ID"/>
+        <img src="https://img.shields.io/badge/Least_Privilege-075985?style=flat-square" alt="Least Privilege"/>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>03 / Microsoft 365 &amp; Cloud</h3>
+      <p>Microsoft 365 service administration; Azure fundamentals.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Microsoft_365-1D4ED8?style=flat-square" alt="Microsoft 365"/>
+        <img src="https://img.shields.io/badge/Exchange_Online-1D4ED8?style=flat-square" alt="Exchange Online"/>
+        <img src="https://img.shields.io/badge/SharePoint_Online-1D4ED8?style=flat-square" alt="SharePoint Online"/>
+        <img src="https://img.shields.io/badge/OneDrive-1D4ED8?style=flat-square" alt="OneDrive"/>
+        <img src="https://img.shields.io/badge/Azure_Fundamentals-1D4ED8?style=flat-square" alt="Azure Fundamentals"/>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>04 / Automation &amp; IT Operations</h3>
+      <p>Administrative scripts, documentation, ticket management and SLAs.</p>
+      <p>
+        <img src="https://img.shields.io/badge/PowerShell-334155?style=flat-square" alt="PowerShell"/>
+        <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&amp;logo=git&amp;logoColor=white" alt="Git"/>
+        <img src="https://img.shields.io/badge/GitHub-24292F?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub"/>
+        <img src="https://img.shields.io/badge/Milvus-334155?style=flat-square" alt="Milvus"/>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>05 / Infrastructure &amp; Networks</h3>
+      <p>Operating systems, networking and troubleshooting.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Windows-0F766E?style=flat-square" alt="Windows"/>
+        <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&amp;logo=linux&amp;logoColor=111827" alt="Linux"/>
+        <img src="https://img.shields.io/badge/TCP%2FIP-0F766E?style=flat-square" alt="TCP/IP"/>
+        <img src="https://img.shields.io/badge/DNS-0F766E?style=flat-square" alt="DNS"/>
+        <img src="https://img.shields.io/badge/DHCP-0F766E?style=flat-square" alt="DHCP"/>
+        <img src="https://img.shields.io/badge/VPN-0F766E?style=flat-square" alt="VPN"/>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>06 / Vulnerability &amp; Patch Management</h3>
+      <p>Vulnerability identification and update tracking.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Vulnerability_Scanning-9A3412?style=flat-square" alt="Vulnerability Scanning"/>
+        <img src="https://img.shields.io/badge/Patch_Management-9A3412?style=flat-square" alt="Patch Management"/>
+      </p>
+    </td>
+  </tr>
+</table>
+
+### Additional knowledge
+
+<p>
+  <img src="https://img.shields.io/badge/Microsoft_Purview-334155?style=flat-square" alt="Microsoft Purview"/>
+  <img src="https://img.shields.io/badge/DLP-334155?style=flat-square" alt="DLP"/>
+  <img src="https://img.shields.io/badge/Backup_%26_Recovery-334155?style=flat-square" alt="Backup & Recovery"/>
+</p>
+
+### Security labs & CTFs
+
+<p>
+  <img src="https://img.shields.io/badge/Wazuh-0369A1?style=flat-square" alt="Wazuh"/>
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&amp;logo=wireshark&amp;logoColor=white" alt="Wireshark"/>
+  <img src="https://img.shields.io/badge/Nmap-334155?style=flat-square" alt="Nmap"/>
+  <img src="https://img.shields.io/badge/Burp_Suite-D94F00?style=flat-square&amp;logo=burpsuite&amp;logoColor=white" alt="Burp Suite"/>
+  <img src="https://img.shields.io/badge/Metasploit-0369A1?style=flat-square&amp;logo=metasploit&amp;logoColor=white" alt="Metasploit"/>
+</p>
+
+SIEM, network traffic analysis and security testing in authorized environments.
+
+## Education and certifications
+
+- **Degree in Cyber Defense** — FIAP (2023–2024)
+
+<table>
+  <tr>
+    <td width="145" align="center" valign="middle">
+      <a href="https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/">
+        <img src="https://images.credly.com/images/02faaa2c-3967-467a-b015-c0747b880faf/blob" width="120" alt="Microsoft Certified: Azure Fundamentals — official badge"/>
+      </a>
+    </td>
+    <td valign="middle">
+      <strong>Microsoft Certified: Azure Fundamentals</strong><br/>
+      <code>AZ-900</code> · Microsoft<br/>
+      Earned certification<br/>
+      <a href="https://www.credly.com/org/microsoft-certification/badge/microsoft-certified-azure-fundamentals.1">Official badge information</a>
+    </td>
+  </tr>
+</table>
+
+### Additional qualifications
+
+- Cybersecurity Hacker Skills — FIAP
+- Professional Qualification in Cybersecurity — FIAP
+- Professional Qualification in Information Security Management — FIAP
+- Professional Qualification in Cyber Intelligence and Counterintelligence — FIAP
+- Penetration testing courses — Alura
+
+## Continuous learning
+
+| Program | Status |
+| :--- | :--- |
+| CompTIA Security+ (SY0-701) | Preparing |
+| LetsDefend — SOC Analyst Learning Path | Planned |
+| Technical and professional English | Developing (intermediate level) |
+
+## Projects and labs
+
+| Project | Description | Availability |
+| :--- | :--- | :--- |
+| Windows Diagnostics | Windows diagnostics using PowerShell | Private repository |
+| Wazuh SIEM Lab | SIEM installation and configuration in a virtual machine | Personal lab; no published link |
+| Active Directory Lab | User management, DNS, DHCP and GPO practice | Personal lab; no published link |
+| Professional portfolio | Background, skills and projects | [Visit](https://wiltonlima.de) |
+
+Other projects: [Financial management application](https://app.wiltonlima.de) · [English Notes](https://github.com/willimaofc/English-Notes).
+
+Labs are conducted in personal or authorized environments. I do not share corporate data, credentials or environment details.
+
+## GitHub statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=willimaofc&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;title_color=38BDF8&amp;icon_color=38BDF8" alt="GitHub statistics"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=willimaofc&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true&amp;title_color=38BDF8" alt="Repository languages"/>
+
+</div>
+
+## Contact
+
+[Portfolio](https://wiltonlima.de) · [LinkedIn](https://linkedin.com/in/wil-limaofc) · [Email](mailto:contato@wiltonlima.de) · [Instagram](https://instagram.com/zx.offsec) · [TryHackMe](https://tryhackme.com/p/zx.offsec)
+
+<div align="center">
+
+<img src="./assets/footer.svg" width="100%" alt="Learn · Build · Protect"/>
+
+</div>

@@ -1,89 +1,191 @@
-<!-- Cabeçalho com efeito de digitação -->
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=22&duration=3000&pause=800&center=true&vCenter=true&width=700&lines=Wilton+Lima+%7C+Cybersecurity+%26+Automation;Pentest+%7C+Red+Team+%7C+CTF+Player;Hack+with+purpose.+Automate+with+passion." alt="Typing SVG" />
+<div align="center">
+
+<img src="./assets/banner.svg" alt="Wilton Lima | Cybersecurity, SecOps, IAM & Automation" width="100%"/>
+
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=38BDF8)](https://wiltonlima.de)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge)](https://linkedin.com/in/wil-limaofc)
+[![E-mail](https://img.shields.io/badge/E--mail-0D1117?style=for-the-badge)](mailto:contato@wiltonlima.de)
+
+**Português** · [English](./README.en.md)
+
+</div>
+
+## Sobre mim
+
+Sou **Wilton Lima**, profissional de TI graduado em **Defesa Cibernética pela FIAP**, com experiência em suporte técnico corporativo, operações de segurança e administração de ambientes Microsoft.
+
+Atuo com gestão de identidades e acessos, análise e tratamento de alertas de segurança, proteção de endpoints e automação de rotinas administrativas.
+
+Meu direcionamento profissional é **Cybersecurity, Security Operations (SOC/SecOps), IAM e Microsoft Security**. Utilizo este GitHub para compartilhar projetos pessoais, laboratórios e documentação técnica.
+
+## Experiência profissional
+
+**Analista de Suporte Técnico N1 | InfoSIC Tecnologia**  
+Setembro de 2025 – Atual
+
+- **Security Operations:** investigação de alertas no Microsoft Defender e tratamento de ameaças no Acronis EDR, incluindo isolamento de dispositivos e quarentena.
+- **IAM:** administração de usuários, grupos, permissões e solicitações de acesso com Active Directory e Microsoft Entra ID.
+- **Microsoft 365:** administração de Exchange Online, SharePoint Online, OneDrive, licenças e políticas de segurança.
+- **Vulnerability & Patch Management:** identificação de vulnerabilidades e acompanhamento de atualizações.
+- **Automation:** desenvolvimento e manutenção de scripts PowerShell para rotinas administrativas.
+- **IT Operations:** registro, priorização e documentação de chamados, troubleshooting e acompanhamento de SLA.
+
+## Tecnologias e conhecimentos
+
+Tecnologias e práticas utilizadas em ambientes corporativos, com conhecimentos complementares e laboratórios identificados separadamente.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>01 / Security Operations &amp; EDR</h3>
+      <p>Triagem e investigação de alertas, isolamento de endpoints e quarentena.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Microsoft_Defender-0369A1?style=flat-square" alt="Microsoft Defender"/>
+        <img src="https://img.shields.io/badge/Acronis_EDR-0369A1?style=flat-square" alt="Acronis EDR"/>
+        <img src="https://img.shields.io/badge/Acronis_Cyber_Protect_Cloud-0369A1?style=flat-square" alt="Acronis Cyber Protect Cloud"/>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>02 / Identity &amp; Access Management</h3>
+      <p>Provisionamento, grupos, permissões e ciclo de vida de identidades.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Active_Directory-075985?style=flat-square" alt="Active Directory"/>
+        <img src="https://img.shields.io/badge/Microsoft_Entra_ID-075985?style=flat-square" alt="Microsoft Entra ID"/>
+        <img src="https://img.shields.io/badge/Least_Privilege-075985?style=flat-square" alt="Least Privilege"/>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>03 / Microsoft 365 &amp; Cloud</h3>
+      <p>Administração de serviços Microsoft 365; fundamentos de Azure.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Microsoft_365-1D4ED8?style=flat-square" alt="Microsoft 365"/>
+        <img src="https://img.shields.io/badge/Exchange_Online-1D4ED8?style=flat-square" alt="Exchange Online"/>
+        <img src="https://img.shields.io/badge/SharePoint_Online-1D4ED8?style=flat-square" alt="SharePoint Online"/>
+        <img src="https://img.shields.io/badge/OneDrive-1D4ED8?style=flat-square" alt="OneDrive"/>
+        <img src="https://img.shields.io/badge/Azure_Fundamentals-1D4ED8?style=flat-square" alt="Azure Fundamentals"/>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>04 / Automation &amp; IT Operations</h3>
+      <p>Scripts administrativos, documentação, chamados e SLA.</p>
+      <p>
+        <img src="https://img.shields.io/badge/PowerShell-334155?style=flat-square" alt="PowerShell"/>
+        <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&amp;logo=git&amp;logoColor=white" alt="Git"/>
+        <img src="https://img.shields.io/badge/GitHub-24292F?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub"/>
+        <img src="https://img.shields.io/badge/Milvus-334155?style=flat-square" alt="Milvus"/>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>05 / Infrastructure &amp; Networks</h3>
+      <p>Sistemas operacionais, redes e troubleshooting.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Windows-0F766E?style=flat-square" alt="Windows"/>
+        <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&amp;logo=linux&amp;logoColor=111827" alt="Linux"/>
+        <img src="https://img.shields.io/badge/TCP%2FIP-0F766E?style=flat-square" alt="TCP/IP"/>
+        <img src="https://img.shields.io/badge/DNS-0F766E?style=flat-square" alt="DNS"/>
+        <img src="https://img.shields.io/badge/DHCP-0F766E?style=flat-square" alt="DHCP"/>
+        <img src="https://img.shields.io/badge/VPN-0F766E?style=flat-square" alt="VPN"/>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>06 / Vulnerability &amp; Patch Management</h3>
+      <p>Identificação de vulnerabilidades e acompanhamento de atualizações.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Vulnerability_Scanning-9A3412?style=flat-square" alt="Vulnerability Scanning"/>
+        <img src="https://img.shields.io/badge/Patch_Management-9A3412?style=flat-square" alt="Patch Management"/>
+      </p>
+    </td>
+  </tr>
+</table>
+
+### Conhecimentos complementares
+
+<p>
+  <img src="https://img.shields.io/badge/Microsoft_Purview-334155?style=flat-square" alt="Microsoft Purview"/>
+  <img src="https://img.shields.io/badge/DLP-334155?style=flat-square" alt="DLP"/>
+  <img src="https://img.shields.io/badge/Backup_%26_Recovery-334155?style=flat-square" alt="Backup & Recovery"/>
 </p>
 
-<h1 align="center">⚡ Wilton Lima // Cybersecurity | Pentest | Automation 👾</h1>
+### Laboratórios de segurança e CTFs
 
-<p align="center">
-  <em>“Hack the mindset, not just the system.”</em><br>
-  <strong>Pentester • Red Team • Cybersecurity Specialist • Automation Developer</strong>
+<p>
+  <img src="https://img.shields.io/badge/Wazuh-0369A1?style=flat-square" alt="Wazuh"/>
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&amp;logo=wireshark&amp;logoColor=white" alt="Wireshark"/>
+  <img src="https://img.shields.io/badge/Nmap-334155?style=flat-square" alt="Nmap"/>
+  <img src="https://img.shields.io/badge/Burp_Suite-D94F00?style=flat-square&amp;logo=burpsuite&amp;logoColor=white" alt="Burp Suite"/>
+  <img src="https://img.shields.io/badge/Metasploit-0369A1?style=flat-square&amp;logo=metasploit&amp;logoColor=white" alt="Metasploit"/>
 </p>
 
----
+SIEM, análise de tráfego de rede e testes de segurança em ambientes autorizados.
 
-### 💀 Sobre mim
-Sou **Wilton Lima**, profissional de **cibersegurança** com foco em **pentest, red team e automação**.  
-Crio **scripts e ferramentas** para otimizar o dia a dia (IT/SecOps), escrevo **writeups de CTF** e mantenho laboratórios para **exploração e escalonamento de privilégios**.
+## Formação e certificações
 
-🔹 CTF Player (TryHackMe | HackTheBox | PicoCTF)  
-🔹 Automação em **Python/Bash** para tarefas de segurança e infraestrutura  
-🔹 Mentalidade: aprender, testar, documentar e evoluir — sempre
+- **Graduação em Defesa Cibernética** — FIAP (2023–2024)
 
----
+<table>
+  <tr>
+    <td width="145" align="center" valign="middle">
+      <a href="https://learn.microsoft.com/pt-br/credentials/certifications/azure-fundamentals/">
+        <img src="https://images.credly.com/images/02faaa2c-3967-467a-b015-c0747b880faf/blob" width="120" alt="Microsoft Certified: Azure Fundamentals — official badge"/>
+      </a>
+    </td>
+    <td valign="middle">
+      <strong>Microsoft Certified: Azure Fundamentals</strong><br/>
+      <code>AZ-900</code> · Microsoft<br/>
+      Certificação conquistada<br/>
+      <a href="https://www.credly.com/org/microsoft-certification/badge/microsoft-certified-azure-fundamentals.1">Informações do selo oficial</a>
+    </td>
+  </tr>
+</table>
 
-### 🧠 Áreas de Interesse
-- Pentest & Red Team • Engenharia Social  
-- Hardening de Redes/Servidores • Análise de Vulnerabilidades  
-- Automação (Python/Bash) • Ferramentas para agilizar fluxos Sec/IT  
-- Frameworks: **NIST**, **ISO 27001**, **MITRE ATT&CK**
+### Qualificações complementares
 
----
+- Cybersecurity Hacker Skills — FIAP
+- Qualificação Profissional em Cibersegurança — FIAP
+- Qualificação Profissional em Gestão de Segurança da Informação — FIAP
+- Qualificação Profissional em Inteligência e Contrainteligência Cibernética — FIAP
+- Cursos de Pentest — Alura
 
-### ⚙️ Tecnologias e Ferramentas
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,bash,linux,html,css,js,git,github,vscode" />
-  <br>
-  <img src="https://skillicons.dev/icons?i=nmap,metasploit,burpsuite,wireshark,docker" />
-</p>
+## Desenvolvimento contínuo
 
----
+| Programa | Status |
+| :--- | :--- |
+| CompTIA Security+ (SY0-701) | Em preparação |
+| LetsDefend — SOC Analyst Learning Path | Planejado |
+| Inglês técnico e profissional | Em desenvolvimento (nível intermediário) |
 
-### 🚀 Projetos em Destaque
-- 🔐 **Pentest Labs:** exploração, privesc (Linux/Windows) e pós-exploração  
-- ⚡ **Automações:** coleta de evidências, parsing de logs, varreduras e relatórios  
-- 👾 **Writeups & CTFs:** soluções com foco em metodologia e reprodução  
-- 🌐 **Portfólio:** [willimaofc.github.io](https://willimaofc.github.io)
+## Projetos e laboratórios
 
----
+| Projeto | Descrição | Disponibilidade |
+| :--- | :--- | :--- |
+| Windows Diagnostics | Diagnóstico de ambientes Windows com PowerShell | Repositório privado |
+| Wazuh SIEM Lab | Instalação e configuração de SIEM em máquina virtual | Laboratório pessoal; sem link publicado |
+| Active Directory Lab | Práticas com usuários, DNS, DHCP e GPO | Laboratório pessoal; sem link publicado |
+| Portfólio profissional | Trajetória, competências e projetos | [Visitar](https://wiltonlima.de) |
 
-### 🎓 Formação & Certificações
-- ✅ **Bacharel em Defesa Cibernética – FIAP (concluído)**  
-- 🧩 **IC-PEN-1560** – Pentester Associado (IBSEC)  
-- 📚 **Cybersecurity Hacker Skills** (FIAP), estudos contínuos em Linux, Redes e Eng. Social
+Outros projetos: [Aplicação de gerenciamento financeiro](https://app.wiltonlima.de) · [English Notes](https://github.com/willimaofc/English-Notes).
 
----
+Os laboratórios são realizados em ambientes próprios ou autorizados. Não compartilho dados, credenciais ou informações de ambientes corporativos.
 
-### 🧰 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=willimaofc&show_icons=true&theme=github_dark&hide_border=true" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=willimaofc&layout=compact&theme=github_dark&hide_border=true" height="150" />
-</p>
+## Estatísticas do GitHub
 
----
+<div align="center">
 
-### 🔗 Perfis e Badges
-<p align="center">
-  <a href="https://tryhackme.com/p/zx.offsec"><img src="https://img.shields.io/badge/TryHackMe-%2312100E.svg?&style=for-the-badge&logo=tryhackme&logoColor=red" /></a>
-  <a href="https://app.hackthebox.com/profile/"><img src="https://img.shields.io/badge/HackTheBox-111927?style=for-the-badge&logo=hackthebox&logoColor=green" /></a>
-  <a href="https://linkedin.com/in/wil-limaofc"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://github.com/willimaofc"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" /></a>
-</p>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=willimaofc&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;title_color=38BDF8&amp;icon_color=38BDF8&amp;locale=pt-br" alt="Estatísticas do GitHub"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=willimaofc&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true&amp;title_color=38BDF8&amp;locale=pt-br" alt="Linguagens dos repositórios"/>
 
----
+</div>
 
-### 🧮 Contador e Status
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=willimaofc&label=Visitors&color=0e75b6&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Status%3A-Always%20Learning-success?style=for-the-badge" />
-</p>
+## Contato
 
----
+[Portfólio](https://wiltonlima.de) · [LinkedIn](https://linkedin.com/in/wil-limaofc) · [E-mail](mailto:contato@wiltonlima.de) · [Instagram](https://instagram.com/zx.offsec) · [TryHackMe](https://tryhackme.com/p/zx.offsec)
 
-### 🖥️ Terminal Mode
-```bash
-$ whoami
-> wilton_lima
+<div align="center">
 
-$ echo "Cybersecurity | Pentest | Automation | Red Team"
-> Always be better than you were yesterday.
+<img src="./assets/footer.svg" width="100%" alt="Learn · Build · Protect"/>
+
+</div>
