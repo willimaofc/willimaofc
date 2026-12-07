@@ -163,7 +163,7 @@ def render(data,theme):
         label(350,410,f'Current streak: {data["current"]} days')
         label(640,410,f'Longest streak: {data["longest"]} days')
         text(26,449,"LANGUAGES / PUBLIC NON-FORK REPOSITORIES",17,accent,"bold")
-        langs=data["langs"]; total=sum(langs.values()); palette=["#3572a5","#e34c26","#563d7c","#89e051","#5391fe","#64748b"]
+        langs=collections.Counter(data["langs"]); total=sum(langs.values()); palette=["#3572a5","#e34c26","#563d7c","#89e051","#5391fe","#64748b"]
         groups=langs.most_common(5)
         if total>sum(n for _,n in groups):
             groups.append(("Other",total-sum(n for _,n in groups)))
