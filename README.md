@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Wilton Lima | Cybersecurity, SecOps, IAM & Automation" width="100%"/>
+<img src="./assets/banner.png" alt="Wilton Lima | Cybersecurity, SecOps, IAM & Automation" width="100%"/>
 
 [![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=38BDF8)](https://wiltonlima.de)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge)](https://linkedin.com/in/wil-limaofc)
