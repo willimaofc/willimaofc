@@ -209,14 +209,6 @@ Os laboratórios são realizados em ambientes próprios ou autorizados. Não com
 
 <!-- ANALYTICS:END -->
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/dashboard-dark.svg?v=b61452505d84"/>
-    <source media="(prefers-color-scheme: light)" srcset="./assets/analytics/dashboard-light.svg?v=de571cdb730d"/>
-    <img src="./assets/analytics/dashboard-dark.svg?v=b61452505d84" width="100%" alt="Estatísticas públicas: commits, pull requests, issues, atividade, sequência, linguagens"/>
-  </picture>
-</div>
-
 Somente atividade pública. Os totais históricos usam commits de autoria própria indexados na branch padrão, PRs e issues abertos; o calendário e as sequências cobrem os últimos 12 meses em UTC. As linguagens são medidas em bytes nos repositórios públicos que não são forks. É uma métrica própria, não a contagem nativa de contribuições do GitHub.
 
 [Ver contribuições nativas](https://github.com/willimaofc#year-link) · [Ver commits públicos](https://github.com/search?q=author%3Awillimaofc+is%3Apublic&type=commits)

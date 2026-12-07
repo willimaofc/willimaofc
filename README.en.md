@@ -209,14 +209,6 @@ Labs are conducted in personal or authorized environments. I do not share corpor
 
 <!-- ANALYTICS:END -->
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/dashboard-dark.svg?v=b61452505d84"/>
-    <source media="(prefers-color-scheme: light)" srcset="./assets/analytics/dashboard-light.svg?v=de571cdb730d"/>
-    <img src="./assets/analytics/dashboard-dark.svg?v=b61452505d84" width="100%" alt="Public GitHub analytics: commits, pull requests, issues, activity, streak, languages"/>
-  </picture>
-</div>
-
 Public activity only. Historical totals use indexed default-branch authored commits, opened PRs and issues; the activity calendar and streak cover the last 12 months in UTC. Languages are measured by bytes in public non-fork repositories. This is a custom metric, not the native GitHub contribution count.
 
 [View native contribution activity](https://github.com/willimaofc#year-link) · [View public commits](https://github.com/search?q=author%3Awillimaofc+is%3Apublic&type=commits)
