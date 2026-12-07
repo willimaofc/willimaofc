@@ -199,36 +199,71 @@ def self_test():
         assert esc("<&>") == "&lt;&amp;&gt;"
         assert "RECENT PUBLIC COMMITS" not in render(data,theme)
         ET.fromstring(render(None,theme))
+    assert len(compact_cards(data)) == 6
     print("Self-tests passed: date window, streak, bot and private filtering, escaping and SVG validity.")
 
+def compact_cards(data):
+    palette={"HTML":"#e34c26","CSS":"#563d7c","Python":"#3572a5","JavaScript":"#f1e05a","Ruby":"#701516"}
+    counts=[len(data["commits"]),data["prs"],data["issues"],len(data["commits"])+data["prs"]+data["issues"],data["repos"],data["stars"]]
+    total=sum(data["langs"].values())
+    langs=collections.Counter(data["langs"]).most_common(5)
+    other=total-sum(n for _,n in langs)
+    if other:
+        langs.append(("Other",other))
+    outputs={}
+    for theme in COLORS:
+        bg,panel,border,fg,muted,accent,_=COLORS[theme]
+        for kind,height in [("overview",184),("activity",136),("languages",160)]:
+            parts=[f'<rect x="1" y="1" width="438" height="{height-2}" rx="12" fill="{bg}" stroke="{border}"/>',f'<path d="M16 1H96" stroke="{accent}" stroke-width="2"/>']
+            def txt(x,y,value,size=13,color=None,weight="normal"):
+                parts.append(f'<text x="{x}" y="{y}" font-size="{size}" fill="{color or fg}" font-weight="{weight}">{esc(value)}</text>')
+            if kind=="overview":
+                txt(18,27,"PUBLIC ACTIVITY",12,accent,"bold")
+                for i,(label,value) in enumerate(zip(["Commits","Pull requests","Issues","Contributions","Repositories","Stars"],counts)):
+                    x=18+i%3*140;y=47+i//3*67
+                    txt(x,y+23,f"{value:,}",26,fg,"bold")
+                    txt(x,y+40,label,11,muted)
+            elif kind=="activity":
+                txt(18,27,"CONSISTENCY / 12 MONTHS",12,accent,"bold")
+                for i,(label,value) in enumerate(zip(["Contributions","Current streak","Best streak"],[sum(data["days"].values()),data["current"],data["longest"]])):
+                    txt(18+i*140,76,str(value)+("d" if i else ""),28,fg,"bold")
+                    txt(18+i*140,97,label,11,muted)
+                txt(18,122,"UTC · public indexed events",10,muted)
+            else:
+                txt(18,27,"LANGUAGE DISTRIBUTION",12,accent,"bold")
+                x=18
+                for i,(name,n) in enumerate(langs):
+                    pct=100*n/total if total else 0
+                    width=404*pct/100
+                    color=palette.get(name,"#64748b")
+                    parts.append(f'<rect x="{x:.3f}" y="43" width="{width:.3f}" height="10" fill="{color}"/>')
+                    x+=width
+                    lx=18+i%2*206;ly=77+i//2*24
+                    parts.append(f'<circle cx="{lx+4}" cy="{ly-4}" r="4" fill="{color}"/>')
+                    txt(lx+14,ly,f"{name[:23]} · {pct:.1f}%",12)
+                if not langs:
+                    txt(18,77,"No language bytes reported",12,muted)
+            svg=f'<svg xmlns="http://www.w3.org/2000/svg" width="440" height="{height}" viewBox="0 0 440 {height}"><title>{kind}</title><g font-family="Arial,sans-serif">{"".join(parts)}</g></svg>\n'
+            ET.fromstring(svg)
+            outputs[f"{kind}-{theme}"]=svg
+    return outputs
+
 def update_readme(data, outputs):
-    start, end = "<!-- ANALYTICS:START -->", "<!-- ANALYTICS:END -->"
-    counts = [len(data["commits"]),data["prs"],data["issues"],len(data["commits"])+data["prs"]+data["issues"],data["repos"],data["stars"]]
-    total = sum(data["langs"].values())
-    groups = collections.Counter(data["langs"]).most_common(5)
-    remainder = total - sum(n for _,n in groups)
-    def table(labels, values):
-        cells = "\n".join(f'    <td align="center" width="33%"><strong>{value:,}</strong><br/><sub>{html.escape(label)}</sub></td>' for label,value in zip(labels,values))
-        return '<table width="100%">\n  <tr>\n'+cells+'\n  </tr>\n</table>'
+    import hashlib
+    start,end="<!-- ANALYTICS:START -->","<!-- ANALYTICS:END -->"
+    def picture(kind):
+        def url(theme):
+            key=f"{kind}-{theme}"
+            return f'./assets/analytics/{key}.svg?v='+hashlib.sha256(outputs[key].encode()).hexdigest()[:12]
+        return f'<picture><source media="(prefers-color-scheme: light)" srcset="{url("light")}"/><img src="{url("dark")}" width="440" alt="{kind}"/></picture>'
     for filename,en in [("README.md",False),("README.en.md",True)]:
-        names = ["Commits","Pull requests","Issues","Public contributions","Public repositories","Stars"] if en else ["Commits","Pull requests","Issues","Contribuições públicas","Repositórios públicos","Estrelas"]
-        lines = [start,"","### Public activity" if en else "### Atividade pública","",table(names[:3],counts[:3]),"",table(names[3:],counts[3:]),"","### Consistency · Last 12 months" if en else "### Consistência · Últimos 12 meses","",table(["Contributions","Current streak (days)","Longest streak (days)"] if en else ["Contribuições","Sequência atual (dias)","Maior sequência (dias)"],[sum(data["days"].values()),data["current"],data["longest"]]),"","### Languages · Code volume" if en else "### Linguagens · Volume de código","", "| Language | Distribution | % |" if en else "| Linguagem | Distribuição | % |","| :--- | :--- | ---: |"]
-        visible = groups + ([("Other" if en else "Outras",remainder)] if remainder else [])
-        for name,n in visible:
-            percent=100*n/total if total else 0
-            filled=max(0,min(20,int(percent/5+0.5)))
-            bar="█"*filled+"░"*(20-filled)
-            safe=html.escape(str(name)).replace("|","&#124;").replace("\n"," ")
-            lines.append(f'| {safe} | {chr(96)}{bar}{chr(96)} | {percent:.1f}% |')
-        if not visible:
-            lines.append("| — | — | — |")
-        lines += ["", ("*Last successful synchronization: " if en else "*Última sincronização bem-sucedida: ") + data["synced_at"] + " UTC*", "",end]
+        stamp=("Last successful synchronization" if en else "Última sincronização bem-sucedida")+": "+data["synced_at"]+" UTC"
+        lines=[start,"",'<div align="center">',*["  "+picture(k) for k in ("overview","activity","languages")],'  <br/>','  <img src="https://komarev.com/ghpvc/?username=willimaofc&amp;label=Profile%20Views&amp;color=0369a1&amp;style=flat-square" alt="Profile views"/>',"</div>","",f"*{stamp}*","",end]
         path=Path(filename)
         text=path.read_text(encoding="utf-8")
         if text.count(start)!=1 or text.count(end)!=1 or text.index(start)>text.index(end):
             raise ValueError("Invalid analytics markers")
-        text=text[:text.index(start)]+"\n".join(lines)+text[text.index(end)+len(end):]
-        path.write_text(text,encoding="utf-8")
+        path.write_text(text[:text.index(start)]+"\n".join(lines)+text[text.index(end)+len(end):],encoding="utf-8")
 
 def main():
     self_test()
@@ -238,10 +273,12 @@ def main():
     data=None if "--placeholder" in sys.argv else collect(today)
     if data is not None:
         data["synced_at"] = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M")
-    outputs={theme:render(data,theme) for theme in COLORS}
+    if data is None:
+        raise ValueError("Live data required; existing cards preserved")
+    outputs=compact_cards(data)
     OUT.mkdir(parents=True,exist_ok=True)
     for theme,content in outputs.items():
-        (OUT/f"dashboard-{theme}.svg").write_text(content,encoding="utf-8")
+        (OUT/f"{theme}.svg").write_text(content,encoding="utf-8")
     if data is not None:
         update_readme(data, outputs)
         print(f'Public totals: {len(data["commits"])} commits, {data["prs"]} PRs, {data["issues"]} issues')

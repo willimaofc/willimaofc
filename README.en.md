@@ -193,43 +193,13 @@ Labs are conducted in personal or authorized environments. I do not share corpor
 
 <!-- ANALYTICS:START -->
 
-### Public activity
-
-<table width="100%">
-  <tr>
-    <td align="center" width="33%"><strong>80</strong><br/><sub>Commits</sub></td>
-    <td align="center" width="33%"><strong>0</strong><br/><sub>Pull requests</sub></td>
-    <td align="center" width="33%"><strong>0</strong><br/><sub>Issues</sub></td>
-  </tr>
-</table>
-
-<table width="100%">
-  <tr>
-    <td align="center" width="33%"><strong>80</strong><br/><sub>Public contributions</sub></td>
-    <td align="center" width="33%"><strong>4</strong><br/><sub>Public repositories</sub></td>
-    <td align="center" width="33%"><strong>0</strong><br/><sub>Stars</sub></td>
-  </tr>
-</table>
-
-### Consistency · Last 12 months
-
-<table width="100%">
-  <tr>
-    <td align="center" width="33%"><strong>10</strong><br/><sub>Contributions</sub></td>
-    <td align="center" width="33%"><strong>2</strong><br/><sub>Current streak (days)</sub></td>
-    <td align="center" width="33%"><strong>2</strong><br/><sub>Longest streak (days)</sub></td>
-  </tr>
-</table>
-
-### Languages · Code volume
-
-| Language | Distribution | % |
-| :--- | :--- | ---: |
-| HTML | `█████████░░░░░░░░░░░` | 47.3% |
-| CSS | `██████░░░░░░░░░░░░░░` | 28.6% |
-| Python | `███░░░░░░░░░░░░░░░░░` | 15.9% |
-| JavaScript | `██░░░░░░░░░░░░░░░░░░` | 8.1% |
-| Ruby | `░░░░░░░░░░░░░░░░░░░░` | 0.1% |
+<div align="center">
+  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/analytics/overview-light.svg?v=950c501652"/><img src="./assets/analytics/overview-dark.svg?v=950c501652" width="440" alt="overview"/></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/analytics/activity-light.svg?v=950c501652"/><img src="./assets/analytics/activity-dark.svg?v=950c501652" width="440" alt="activity"/></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/analytics/languages-light.svg?v=950c501652"/><img src="./assets/analytics/languages-dark.svg?v=950c501652" width="440" alt="languages"/></picture>
+  <br/>
+  <img src="https://komarev.com/ghpvc/?username=willimaofc&amp;label=Profile%20Views&amp;color=0369a1&amp;style=flat-square" alt="Profile views"/>
+</div>
 
 *Last successful synchronization: 2026-12-07 00:30 UTC*
 
