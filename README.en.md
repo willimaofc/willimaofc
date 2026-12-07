@@ -207,19 +207,19 @@ Labs are conducted in personal or authorized environments. I do not share corpor
 
 ### Recent public commits
 
-- [`d2b4df5`](https://github.com/willimaofc/willimaofc/commit/d2b4df5) — fix(analytics): normalize language counts before rendering · 2026-12-07 (UTC)
-- [`ed7b559`](https://github.com/willimaofc/willimaofc/commit/ed7b559) — feat(profile): add public GitHub Analytics v2 dashboard · 2026-12-07 (UTC)
-- [`7dbf5b9`](https://github.com/willimaofc/willimaofc/commit/7dbf5b9) — feat(profile): sync only active public Credly badges · 2026-12-06 (UTC)
-- [`1a81896`](https://github.com/willimaofc/willimaofc/commit/1a81896) — fix(profile): improve credentials, contact icons and GitHub statis… · 2026-12-06 (UTC)
-- [`7f2d1f2`](https://github.com/willimaofc/willimaofc/commit/7f2d1f2) — feat(profile): redesign professional cybersecurity profile · 2026-12-06 (UTC)
+- [`d2b4df5`](https://github.com/willimaofc/willimaofc/commit/d2b4df5199453818fd139ccf5b7b04f93e429bf6) — fix(analytics): normalize language counts before rendering · 2026-12-07 (UTC)
+- [`ed7b559`](https://github.com/willimaofc/willimaofc/commit/ed7b559717a66e0173bfa3d730aef4df071f933c) — feat(profile): add public GitHub Analytics v2 dashboard · 2026-12-07 (UTC)
+- [`7dbf5b9`](https://github.com/willimaofc/willimaofc/commit/7dbf5b9f180f5fa7b607401b2788bd8a8004b000) — feat(profile): sync only active public Credly badges · 2026-12-06 (UTC)
+- [`1a81896`](https://github.com/willimaofc/willimaofc/commit/1a81896e4840ea3af177a9d8fdffcc0277350912) — fix(profile): improve credentials, contact icons and GitHub statistics · 2026-12-06 (UTC)
+- [`7f2d1f2`](https://github.com/willimaofc/willimaofc/commit/7f2d1f2c84400c4beead9cb9b6b0800039f9e554) — feat(profile): redesign professional cybersecurity profile · 2026-12-06 (UTC)
 
 <!-- ANALYTICS:END -->
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/dashboard-dark.svg?v=23cb2af3face"/>
-    <source media="(prefers-color-scheme: light)" srcset="./assets/analytics/dashboard-light.svg?v=62875e8eb9f0"/>
-    <img src="./assets/analytics/dashboard-dark.svg?v=23cb2af3face" width="100%" alt="Public GitHub analytics: commits, pull requests, issues, activity, streak, languages and recent commits"/>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/dashboard-dark.svg?v=3476b5642a21"/>
+    <source media="(prefers-color-scheme: light)" srcset="./assets/analytics/dashboard-light.svg?v=512e7341726c"/>
+    <img src="./assets/analytics/dashboard-dark.svg?v=3476b5642a21" width="100%" alt="Public GitHub analytics: commits, pull requests, issues, activity, streak, languages and recent commits"/>
   </picture>
 </div>
 
