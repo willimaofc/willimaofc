@@ -134,7 +134,7 @@ def render(data,theme):
     def text(x,y,value,size=14,color=None,weight="normal",anchor="start"):
         svg.append(f'<text x="{x}" y="{y}" font-size="{size}" fill="{color or fg}" font-weight="{weight}" text-anchor="{anchor}">{esc(value)}</text>')
     def label(x,y,value): text(x,y,value,12,muted)
-    rect(1,1,918,799,bg,border,14)
+    rect(1,1,918,599,bg,border,14)
     text(26,36,"GITHUB / ACTIVITY OVERVIEW",23,accent,"bold")
     label(26,57,"Public activity · Authored commits, opened pull requests and issues")
     if data is None:
@@ -143,7 +143,7 @@ def render(data,theme):
         for idx,title in enumerate(["COMMITS","PULL REQUESTS","ISSUES","CONTRIBUTIONS","PUBLIC REPOS","STARS"]):
             x=26+(idx%3)*294;y=160+(idx//3)*90
             rect(x,y,280,75,panel,border,8);label(x+14,y+22,title);text(x+14,y+53,"—",26,accent,"bold")
-        label(26,370,"Contribution calendar, streak, languages and recent commits will appear after synchronization.")
+        label(26,370,"Contribution calendar, streak and languages will appear after synchronization.")
         height=405
     else:
         metrics=[("COMMITS",len(data["commits"])),("PULL REQUESTS",data["prs"]),("ISSUES",data["issues"]),("PUBLIC CONTRIBUTIONS",len(data["commits"])+data["prs"]+data["issues"]),("PUBLIC REPOS",data["repos"]),("STARS",data["stars"])]
@@ -174,22 +174,12 @@ def render(data,theme):
             lx=26+(i%3)*294;ly=507+(i//3)*22
             rect(lx,ly-10,10,10,palette[i],rx=2);text(lx+16,ly,f"{name[:28]} · {100*n/total:.1f}%",12)
         if not groups: label(26,482,"No language bytes reported")
-        text(26,565,"RECENT PUBLIC COMMITS / HUMAN AUTHOR",17,accent,"bold")
-        for i,c in enumerate(data["commits"][:5]):
-            y=590+i*31
-            rect(26,y-15,868,27,panel,rx=4)
-            text(36,y+3,c["date"].isoformat(),11,muted)
-            text(121,y+3,c["sha"][:7],11,accent)
-            msg=c["message"][:66]+("…" if len(c["message"])>66 else "")
-            text(184,y+3,msg,12)
-            text(884,y+3,c["repo"][:25],10,muted,anchor="end")
-        if not data["commits"]: label(26,595,"No matching public commits")
-        label(26,769,"GitHub REST API · Default-branch indexed commits · UTC · Updated "+data["today"].isoformat())
-        label(26,787,"Contributions = commits + opened PRs + opened issues; not the native GitHub calendar.")
-        height=800
+        label(26,569,"GitHub REST API · Default-branch indexed commits · UTC · Updated "+data["today"].isoformat())
+        label(26,587,"Contributions = commits + opened PRs + opened issues; not the native GitHub calendar.")
+        height=600
     # Fit the empty-state border to its shorter viewBox.
     if data is None:
-        svg[0]=svg[0].replace('height="799"','height="404"')
+        svg[0]=svg[0].replace('height="599"','height="404"')
     result=f'<svg xmlns="http://www.w3.org/2000/svg" width="920" height="{height}" viewBox="0 0 920 {height}" role="img"><title>Public GitHub activity dashboard</title><g font-family="Arial, sans-serif">{"".join(svg)}</g></svg>\n'
     ET.fromstring(result)
     return result
@@ -206,7 +196,8 @@ def self_test():
     assert calculate(dt.date(2024,2,29),[],[],[])[1:]==(0,0)
     data=dict(commits=[c],prs=1,issues=0,repos=1,stars=0,langs={"Python":80,"CSS":20},days=days,current=current,longest=longest,today=today)
     for theme in COLORS:
-        assert "&lt;&amp;&gt;" in render(data,theme)
+        assert esc("<&>") == "&lt;&amp;&gt;"
+        assert "RECENT PUBLIC COMMITS" not in render(data,theme)
         ET.fromstring(render(None,theme))
     print("Self-tests passed: date window, streak, bot and private filtering, escaping and SVG validity.")
 
@@ -224,12 +215,8 @@ def update_readme(data, outputs):
         lines = [start, "| Metric | Total |" if en else "| Métrica | Total |", "| :--- | ---: |"] + [f"| {name} | {count:,} |" for name,count in zip(names,counts)]
         period = sum(data["days"].values())
         current,longest = data["current"],data["longest"]
-        lines += ["",f"**Last 12 months:** {period} contributions · Current streak: {current} days · Longest streak: {longest} days" if en else f"**Últimos 12 meses:** {period} contribuições · Sequência atual: {current} dias · Maior sequência: {longest} dias","",("**Languages by code volume:** " if en else "**Linguagens por volume de código:** ")+lang,"","### Recent public commits" if en else "### Commits públicos recentes",""]
-        for c in data["commits"][:5]:
-            lines.append(f'- [{chr(96)}{c["sha"][:7]}{chr(96)}]({c["url"]}) — {safe(c["message"])} · {c["date"].isoformat()} (UTC)')
-        if not data["commits"]:
-            lines.append("No public commits found." if en else "Nenhum commit público encontrado.")
-        lines += ["",end]
+        lines += ["",f"**Last 12 months:** {period} contributions · Current streak: {current} days · Longest streak: {longest} days" if en else f"**Últimos 12 meses:** {period} contribuições · Sequência atual: {current} dias · Maior sequência: {longest} dias","",("**Languages by code volume:** " if en else "**Linguagens por volume de código:** ")+lang]
+        lines += ["", ("*Last successful synchronization: " if en else "*Última sincronização bem-sucedida: ") + data["synced_at"] + " UTC*", "",end]
         path=Path(filename)
         text=path.read_text(encoding="utf-8")
         if text.count(start)!=1 or text.count(end)!=1 or text.index(start)>text.index(end):
@@ -246,6 +233,8 @@ def main():
         return
     today=dt.datetime.now(dt.timezone.utc).date()
     data=None if "--placeholder" in sys.argv else collect(today)
+    if data is not None:
+        data["synced_at"] = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M")
     outputs={theme:render(data,theme) for theme in COLORS}
     OUT.mkdir(parents=True,exist_ok=True)
     for theme,content in outputs.items():
