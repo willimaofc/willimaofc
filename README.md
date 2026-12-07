@@ -192,24 +192,48 @@ Os laboratórios são realizados em ambientes próprios ou autorizados. Não com
 ## GitHub Analytics
 
 <!-- ANALYTICS:START -->
-| Métrica | Total |
-| :--- | ---: |
-| Commits | 77 |
-| Pull requests | 0 |
-| Issues | 0 |
-| Contribuições públicas | 77 |
-| Repositórios públicos | 4 |
-| Estrelas | 0 |
 
-**Últimos 12 meses:** 7 contribuições · Sequência atual: 2 dias · Maior sequência: 2 dias
+### Atividade pública
 
-**Linguagens por volume de código:** HTML · 47.3% · CSS · 28.6% · Python · 15.9% · JavaScript · 8.1% · Ruby · 0.1%
+<table width="100%">
+  <tr>
+    <td align="center" width="33%"><strong>77</strong><br/><sub>Commits</sub></td>
+    <td align="center" width="33%"><strong>0</strong><br/><sub>Pull requests</sub></td>
+    <td align="center" width="33%"><strong>0</strong><br/><sub>Issues</sub></td>
+  </tr>
+</table>
+
+<table width="100%">
+  <tr>
+    <td align="center" width="33%"><strong>77</strong><br/><sub>Contribuições públicas</sub></td>
+    <td align="center" width="33%"><strong>4</strong><br/><sub>Repositórios públicos</sub></td>
+    <td align="center" width="33%"><strong>0</strong><br/><sub>Estrelas</sub></td>
+  </tr>
+</table>
+
+### Consistência · Últimos 12 meses
+
+<table width="100%">
+  <tr>
+    <td align="center" width="33%"><strong>7</strong><br/><sub>Contribuições</sub></td>
+    <td align="center" width="33%"><strong>2</strong><br/><sub>Sequência atual (dias)</sub></td>
+    <td align="center" width="33%"><strong>2</strong><br/><sub>Maior sequência (dias)</sub></td>
+  </tr>
+</table>
+
+### Linguagens · Volume de código
+
+| Linguagem | Distribuição | % |
+| :--- | :--- | ---: |
+| HTML | `█████████░░░░░░░░░░░` | 47.3% |
+| CSS | `██████░░░░░░░░░░░░░░` | 28.6% |
+| Python | `███░░░░░░░░░░░░░░░░░` | 15.9% |
+| JavaScript | `██░░░░░░░░░░░░░░░░░░` | 8.1% |
+| Ruby | `░░░░░░░░░░░░░░░░░░░░` | 0.1% |
 
 *Última sincronização bem-sucedida: 2026-12-07 00:24 UTC*
 
 <!-- ANALYTICS:END -->
-
-Somente atividade pública. Os totais históricos usam commits de autoria própria indexados na branch padrão, PRs e issues abertos; o calendário e as sequências cobrem os últimos 12 meses em UTC. As linguagens são medidas em bytes nos repositórios públicos que não são forks. É uma métrica própria, não a contagem nativa de contribuições do GitHub.
 
 [Ver contribuições nativas](https://github.com/willimaofc#year-link) · [Ver commits públicos](https://github.com/search?q=author%3Awillimaofc+is%3Apublic&type=commits)
 

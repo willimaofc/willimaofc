@@ -192,24 +192,48 @@ Labs are conducted in personal or authorized environments. I do not share corpor
 ## GitHub Analytics
 
 <!-- ANALYTICS:START -->
-| Metric | Total |
-| :--- | ---: |
-| Commits | 77 |
-| Pull requests | 0 |
-| Issues | 0 |
-| Public contributions | 77 |
-| Public repositories | 4 |
-| Stars | 0 |
 
-**Last 12 months:** 7 contributions · Current streak: 2 days · Longest streak: 2 days
+### Public activity
 
-**Languages by code volume:** HTML · 47.3% · CSS · 28.6% · Python · 15.9% · JavaScript · 8.1% · Ruby · 0.1%
+<table width="100%">
+  <tr>
+    <td align="center" width="33%"><strong>77</strong><br/><sub>Commits</sub></td>
+    <td align="center" width="33%"><strong>0</strong><br/><sub>Pull requests</sub></td>
+    <td align="center" width="33%"><strong>0</strong><br/><sub>Issues</sub></td>
+  </tr>
+</table>
+
+<table width="100%">
+  <tr>
+    <td align="center" width="33%"><strong>77</strong><br/><sub>Public contributions</sub></td>
+    <td align="center" width="33%"><strong>4</strong><br/><sub>Public repositories</sub></td>
+    <td align="center" width="33%"><strong>0</strong><br/><sub>Stars</sub></td>
+  </tr>
+</table>
+
+### Consistency · Last 12 months
+
+<table width="100%">
+  <tr>
+    <td align="center" width="33%"><strong>7</strong><br/><sub>Contributions</sub></td>
+    <td align="center" width="33%"><strong>2</strong><br/><sub>Current streak (days)</sub></td>
+    <td align="center" width="33%"><strong>2</strong><br/><sub>Longest streak (days)</sub></td>
+  </tr>
+</table>
+
+### Languages · Code volume
+
+| Language | Distribution | % |
+| :--- | :--- | ---: |
+| HTML | `█████████░░░░░░░░░░░` | 47.3% |
+| CSS | `██████░░░░░░░░░░░░░░` | 28.6% |
+| Python | `███░░░░░░░░░░░░░░░░░` | 15.9% |
+| JavaScript | `██░░░░░░░░░░░░░░░░░░` | 8.1% |
+| Ruby | `░░░░░░░░░░░░░░░░░░░░` | 0.1% |
 
 *Last successful synchronization: 2026-12-07 00:24 UTC*
 
 <!-- ANALYTICS:END -->
-
-Public activity only. Historical totals use indexed default-branch authored commits, opened PRs and issues; the activity calendar and streak cover the last 12 months in UTC. Languages are measured by bytes in public non-fork repositories. This is a custom metric, not the native GitHub contribution count.
 
 [View native contribution activity](https://github.com/willimaofc#year-link) · [View public commits](https://github.com/search?q=author%3Awillimaofc+is%3Apublic&type=commits)
 
