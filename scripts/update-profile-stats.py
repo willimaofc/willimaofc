@@ -209,6 +209,37 @@ def self_test():
         assert "&lt;&amp;&gt;" in render(data,theme)
         ET.fromstring(render(None,theme))
     print("Self-tests passed: date window, streak, bot and private filtering, escaping and SVG validity.")
+
+def update_readme(data, outputs):
+    import hashlib
+    import re
+    start, end = "<!-- ANALYTICS:START -->", "<!-- ANALYTICS:END -->"
+    def safe(value):
+        return re.sub(r'([\\\x60*_\[\]<>|])', r'\\\1', str(value)).replace("\n"," ")
+    counts = [len(data["commits"]),data["prs"],data["issues"],len(data["commits"])+data["prs"]+data["issues"],data["repos"],data["stars"]]
+    total = sum(data["langs"].values())
+    lang = " · ".join(f"{safe(n)} · {100*v/total:.1f}%" for n,v in collections.Counter(data["langs"]).most_common(5)) if total else "—"
+    for filename,en in [("README.md",False),("README.en.md",True)]:
+        names = ["Commits","Pull requests","Issues","Public contributions","Public repositories","Stars"] if en else ["Commits","Pull requests","Issues","Contribuições públicas","Repositórios públicos","Estrelas"]
+        lines = [start, "| Metric | Total |" if en else "| Métrica | Total |", "| :--- | ---: |"] + [f"| {name} | {count:,} |" for name,count in zip(names,counts)]
+        period = sum(data["days"].values())
+        current,longest = data["current"],data["longest"]
+        lines += ["",f"**Last 12 months:** {period} contributions · Current streak: {current} days · Longest streak: {longest} days" if en else f"**Últimos 12 meses:** {period} contribuições · Sequência atual: {current} dias · Maior sequência: {longest} dias","",("**Languages by code volume:** " if en else "**Linguagens por volume de código:** ")+lang,"","### Recent public commits" if en else "### Commits públicos recentes",""]
+        for c in data["commits"][:5]:
+            lines.append(f'- [{chr(96)}{c["sha"][:7]}{chr(96)}]({c["url"]}) — {safe(c["message"])} · {c["date"].isoformat()} (UTC)')
+        if not data["commits"]:
+            lines.append("No public commits found." if en else "Nenhum commit público encontrado.")
+        lines += ["",end]
+        path=Path(filename)
+        text=path.read_text(encoding="utf-8")
+        if text.count(start)!=1 or text.count(end)!=1 or text.index(start)>text.index(end):
+            raise ValueError("Invalid analytics markers")
+        text=text[:text.index(start)]+"\n".join(lines)+text[text.index(end)+len(end):]
+        for theme,svg in outputs.items():
+            digest=hashlib.sha256(svg.encode()).hexdigest()[:12]
+            text=re.sub(r"(\./assets/analytics/dashboard-"+theme+r"\.svg)(?:\?v=[0-9a-f]+)?",lambda m:m.group(1)+"?v="+digest,text)
+        path.write_text(text,encoding="utf-8")
+
 def main():
     self_test()
     if "--test" in sys.argv:
@@ -220,6 +251,7 @@ def main():
     for theme,content in outputs.items():
         (OUT/f"dashboard-{theme}.svg").write_text(content,encoding="utf-8")
     if data is not None:
+        update_readme(data, outputs)
         print(f'Public totals: {len(data["commits"])} commits, {data["prs"]} PRs, {data["issues"]} issues')
 if __name__=="__main__":
     main()

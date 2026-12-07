@@ -191,11 +191,35 @@ Os laboratórios são realizados em ambientes próprios ou autorizados. Não com
 
 ## GitHub Analytics
 
+<!-- ANALYTICS:START -->
+| Métrica | Total |
+| :--- | ---: |
+| Commits | 76 |
+| Pull requests | 0 |
+| Issues | 0 |
+| Contribuições públicas | 76 |
+| Repositórios públicos | 4 |
+| Estrelas | 0 |
+
+**Últimos 12 meses:** 6 contribuições · Sequência atual: 2 dias · Maior sequência: 2 dias
+
+**Linguagens por volume de código:** HTML · 47.3% · CSS · 28.6% · Python · 15.9% · JavaScript · 8.1% · Ruby · 0.1%
+
+### Commits públicos recentes
+
+- [`d2b4df5`](https://github.com/willimaofc/willimaofc/commit/d2b4df5) — fix(analytics): normalize language counts before rendering · 2026-12-07 (UTC)
+- [`ed7b559`](https://github.com/willimaofc/willimaofc/commit/ed7b559) — feat(profile): add public GitHub Analytics v2 dashboard · 2026-12-07 (UTC)
+- [`7dbf5b9`](https://github.com/willimaofc/willimaofc/commit/7dbf5b9) — feat(profile): sync only active public Credly badges · 2026-12-06 (UTC)
+- [`1a81896`](https://github.com/willimaofc/willimaofc/commit/1a81896) — fix(profile): improve credentials, contact icons and GitHub statis… · 2026-12-06 (UTC)
+- [`7f2d1f2`](https://github.com/willimaofc/willimaofc/commit/7f2d1f2) — feat(profile): redesign professional cybersecurity profile · 2026-12-06 (UTC)
+
+<!-- ANALYTICS:END -->
+
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/dashboard-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="./assets/analytics/dashboard-light.svg"/>
-    <img src="./assets/analytics/dashboard-dark.svg" width="100%" alt="Estatísticas públicas: commits, pull requests, issues, atividade, sequência, linguagens e commits recentes"/>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/dashboard-dark.svg?v=23cb2af3face"/>
+    <source media="(prefers-color-scheme: light)" srcset="./assets/analytics/dashboard-light.svg?v=62875e8eb9f0"/>
+    <img src="./assets/analytics/dashboard-dark.svg?v=23cb2af3face" width="100%" alt="Estatísticas públicas: commits, pull requests, issues, atividade, sequência, linguagens e commits recentes"/>
   </picture>
 </div>
 

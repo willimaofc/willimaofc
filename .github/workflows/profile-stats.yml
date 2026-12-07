@@ -31,7 +31,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/analytics/dashboard-dark.svg assets/analytics/dashboard-light.svg
+          git add README.md README.en.md assets/analytics/dashboard-dark.svg assets/analytics/dashboard-light.svg
           git diff --cached --quiet && exit 0
           git commit -m "chore(profile): refresh public GitHub analytics"
           git pull --rebase origin main
