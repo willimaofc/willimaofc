@@ -189,15 +189,19 @@ Outros projetos: [Aplicação de gerenciamento financeiro](https://app.wiltonlim
 
 Os laboratórios são realizados em ambientes próprios ou autorizados. Não compartilho dados, credenciais ou informações de ambientes corporativos.
 
-## Estatísticas do GitHub
+## GitHub Analytics
 
 <div align="center">
-
-<a href="https://github.com/willimaofc?tab=repositories"><img src="./assets/github-stats.svg" width="100%" alt="Estatísticas dos repositórios públicos do GitHub"/></a>
-
-[Ver atividade e contribuições no GitHub](https://github.com/willimaofc#year-link)
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics/dashboard-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="./assets/analytics/dashboard-light.svg"/>
+    <img src="./assets/analytics/dashboard-dark.svg" width="100%" alt="Estatísticas públicas: commits, pull requests, issues, atividade, sequência, linguagens e commits recentes"/>
+  </picture>
 </div>
+
+Somente atividade pública. Os totais históricos usam commits de autoria própria indexados na branch padrão, PRs e issues abertos; o calendário e as sequências cobrem os últimos 12 meses em UTC. As linguagens são medidas em bytes nos repositórios públicos que não são forks. É uma métrica própria, não a contagem nativa de contribuições do GitHub.
+
+[Ver contribuições nativas](https://github.com/willimaofc#year-link) · [Ver commits públicos](https://github.com/search?q=author%3Awillimaofc+is%3Apublic&type=commits)
 
 ## Contato
 

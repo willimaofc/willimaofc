@@ -1,8 +1,13 @@
-name: Update profile statistics
+name: GitHub Analytics v2
 on:
   schedule:
     - cron: '17 6 * * *'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/profile-stats.yml'
+      - 'scripts/update-profile-stats.py'
 permissions:
   contents: write
 concurrency:
@@ -11,20 +16,23 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           ref: main
-      - name: Generate public repository statistics
+      - name: Validate analytics logic
+        run: python3 scripts/update-profile-stats.py --test
+      - name: Generate public analytics
         env:
           GH_TOKEN: ${{ github.token }}
         run: python3 scripts/update-profile-stats.py
-      - name: Commit updated card
+      - name: Publish validated SVGs
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/github-stats.svg
+          git add assets/analytics/dashboard-dark.svg assets/analytics/dashboard-light.svg
           git diff --cached --quiet && exit 0
-          git commit -m "chore(profile): refresh public GitHub statistics"
+          git commit -m "chore(profile): refresh public GitHub analytics"
+          git pull --rebase origin main
           git push origin HEAD:main
