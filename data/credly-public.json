@@ -1,6 +1,13 @@
 {
   "badges": [
     {
+      "name": "Cloud Tech Professional EDR",
+      "issuer": "Acronis",
+      "expires": "2027-12-08",
+      "url": "https://www.credly.com/badges/9ea5bc53-8cc4-40f0-9041-824af3e7e86d/public_url",
+      "image": "https://images.credly.com/images/55723d51-023f-4a58-aceb-7cc18ec69a1a/blob"
+    },
+    {
       "name": "Cloud Tech Professional Microsoft 365",
       "issuer": "Acronis",
       "expires": "2027-07-10",
