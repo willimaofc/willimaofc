@@ -1,6 +1,20 @@
 {
   "badges": [
     {
+      "name": "Acronis Cyber Protect – Cybersecurity Basics",
+      "issuer": "Acronis",
+      "expires": "2027-12-09",
+      "url": "https://www.credly.com/badges/141c7e0a-d1d9-4cd1-8227-5d26c531bccd/public_url",
+      "image": "https://images.credly.com/images/646f6461-5ce8-4642-b2d8-9755e5ee04e3/blob"
+    },
+    {
+      "name": "Cloud Tech Pro - Backup",
+      "issuer": "Acronis",
+      "expires": "2027-12-09",
+      "url": "https://www.credly.com/badges/ffde31db-1396-4a0a-9903-3ff32e915159/public_url",
+      "image": "https://images.credly.com/images/4c1d77b7-9c7b-425a-b7de-8a55551f70e1/blob"
+    },
+    {
       "name": "Cloud Tech Professional EDR",
       "issuer": "Acronis",
       "expires": "2027-12-08",
@@ -20,6 +34,13 @@
       "expires": "2027-12-03",
       "url": "https://www.credly.com/badges/697e9a8d-8f18-4e0d-9554-bc021e2eda28/public_url",
       "image": "https://images.credly.com/images/4b3e5fe7-38d7-4f19-aece-e27487803192/blob"
+    },
+    {
+      "name": "RMM & PSA Basic Course",
+      "issuer": "Acronis",
+      "expires": "2027-12-09",
+      "url": "https://www.credly.com/badges/78fb45e0-e2a0-46a2-9bc4-f1f788c3ec8a/public_url",
+      "image": "https://images.credly.com/images/c43b5038-fb81-4952-ab28-e2937522c14b/blob"
     }
   ]
 }
