@@ -197,14 +197,14 @@ Os laboratórios são realizados em ambientes próprios ou autorizados. Não com
 <!-- ANALYTICS:START -->
 
 <div align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/analytics/overview-light.svg?v=9523655e3f3b"/><img src="./assets/analytics/overview-dark.svg?v=552aa2980dfe" width="440" alt="overview"/></picture>
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/analytics/activity-light.svg?v=aff50e41757b"/><img src="./assets/analytics/activity-dark.svg?v=f29b17ef8206" width="440" alt="activity"/></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/analytics/overview-light.svg?v=5c777fe9fb98"/><img src="./assets/analytics/overview-dark.svg?v=f0d28b0d078a" width="440" alt="overview"/></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/analytics/activity-light.svg?v=354b8b7d4fe6"/><img src="./assets/analytics/activity-dark.svg?v=362963e065c9" width="440" alt="activity"/></picture>
   <picture><source media="(prefers-color-scheme: light)" srcset="./assets/analytics/languages-light.svg?v=f89639fed5be"/><img src="./assets/analytics/languages-dark.svg?v=9d011866d3e6" width="440" alt="languages"/></picture>
   <br/>
   <img src="https://komarev.com/ghpvc/?username=willimaofc&amp;label=Profile%20Views&amp;color=0369a1&amp;style=flat-square" alt="Profile views"/>
 </div>
 
-*Última sincronização bem-sucedida: 2026-12-13 21:38 UTC*
+*Última sincronização bem-sucedida: 2026-12-15 01:46 UTC*
 
 <!-- ANALYTICS:END -->
 
