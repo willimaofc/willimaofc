@@ -4,7 +4,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=38BDF8)](https://wiltonlima.tech)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge)](https://linkedin.com/in/wil-limaofc)
-[![Email](https://img.shields.io/badge/Email-0D1117?style=for-the-badge)](mailto:contato@wiltonlima.de)
+[![Email](https://img.shields.io/badge/Email-0D1117?style=for-the-badge)](mailto:wiltonlima.oficial@outlook.com)
 
 [Português](./README.md) · **English**
 
@@ -188,7 +188,7 @@ SIEM, network traffic analysis and security testing in authorized environments.
 | Active Directory Lab | User management, DNS, DHCP and GPO practice | Personal lab; no published link |
 | Professional portfolio | Background, skills and projects | [Visit](https://wiltonlima.tech) |
 
-Other projects: [Financial management application](https://app.wiltonlima.de) · [English Notes](https://github.com/willimaofc/English-Notes).
+Other projects: [English Notes](https://github.com/willimaofc/English-Notes).
 
 Labs are conducted in personal or authorized environments. I do not share corporate data, credentials or environment details.
 
@@ -217,7 +217,7 @@ Labs are conducted in personal or authorized environments. I do not share corpor
     <tr>
       <td align="center" width="100"><a href="https://wiltonlima.tech"><img src="./assets/icons/website.svg" width="38" height="38" alt="Portfolio"/><br/>Portfolio</a></td>
       <td align="center" width="100"><a href="https://linkedin.com/in/wil-limaofc"><img src="./assets/icons/linkedin.svg" width="38" height="38" alt="LinkedIn"/><br/>LinkedIn</a></td>
-      <td align="center" width="100"><a href="mailto:contato@wiltonlima.de"><img src="./assets/icons/email.svg" width="38" height="38" alt="Email"/><br/>Email</a></td>
+      <td align="center" width="100"><a href="mailto:wiltonlima.oficial@outlook.com"><img src="./assets/icons/email.svg" width="38" height="38" alt="Email"/><br/>Email</a></td>
       <td align="center" width="100"><a href="https://instagram.com/zx.offsec"><img src="./assets/icons/instagram.svg" width="38" height="38" alt="Instagram"/><br/>Instagram</a></td>
       <td align="center" width="100"><a href="https://tryhackme.com/p/zx.offsec"><img src="./assets/icons/tryhackme.svg" width="38" height="38" alt="TryHackMe"/><br/>TryHackMe</a></td>
     </tr>

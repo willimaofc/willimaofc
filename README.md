@@ -4,7 +4,7 @@
 
 [![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=38BDF8)](https://wiltonlima.tech)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge)](https://linkedin.com/in/wil-limaofc)
-[![E-mail](https://img.shields.io/badge/E--mail-0D1117?style=for-the-badge)](mailto:contato@wiltonlima.de)
+[![E-mail](https://img.shields.io/badge/E--mail-0D1117?style=for-the-badge)](mailto:wiltonlima.oficial@outlook.com)
 
 **Português** · [English](./README.en.md)
 
@@ -188,7 +188,7 @@ SIEM, análise de tráfego de rede e testes de segurança em ambientes autorizad
 | Active Directory Lab | Práticas com usuários, DNS, DHCP e GPO | Laboratório pessoal; sem link publicado |
 | Portfólio profissional | Trajetória, competências e projetos | [Visitar](https://wiltonlima.tech) |
 
-Outros projetos: [Aplicação de gerenciamento financeiro](https://app.wiltonlima.de) · [English Notes](https://github.com/willimaofc/English-Notes).
+Outros projetos: [English Notes](https://github.com/willimaofc/English-Notes).
 
 Os laboratórios são realizados em ambientes próprios ou autorizados. Não compartilho dados, credenciais ou informações de ambientes corporativos.
 
@@ -217,7 +217,7 @@ Os laboratórios são realizados em ambientes próprios ou autorizados. Não com
     <tr>
       <td align="center" width="100"><a href="https://wiltonlima.tech"><img src="./assets/icons/website.svg" width="38" height="38" alt="Portfólio"/><br/>Portfólio</a></td>
       <td align="center" width="100"><a href="https://linkedin.com/in/wil-limaofc"><img src="./assets/icons/linkedin.svg" width="38" height="38" alt="LinkedIn"/><br/>LinkedIn</a></td>
-      <td align="center" width="100"><a href="mailto:contato@wiltonlima.de"><img src="./assets/icons/email.svg" width="38" height="38" alt="E-mail"/><br/>E-mail</a></td>
+      <td align="center" width="100"><a href="mailto:wiltonlima.oficial@outlook.com"><img src="./assets/icons/email.svg" width="38" height="38" alt="E-mail"/><br/>E-mail</a></td>
       <td align="center" width="100"><a href="https://instagram.com/zx.offsec"><img src="./assets/icons/instagram.svg" width="38" height="38" alt="Instagram"/><br/>Instagram</a></td>
       <td align="center" width="100"><a href="https://tryhackme.com/p/zx.offsec"><img src="./assets/icons/tryhackme.svg" width="38" height="38" alt="TryHackMe"/><br/>TryHackMe</a></td>
     </tr>
