@@ -188,8 +188,6 @@ SIEM, network traffic analysis and security testing in authorized environments.
 | Active Directory Lab | User management, DNS, DHCP and GPO practice | Personal lab; no published link |
 | Professional portfolio | Background, skills and projects | [Visit](https://wiltonlima.tech) |
 
-Other projects: [English Notes](https://github.com/willimaofc/English-Notes).
-
 Labs are conducted in personal or authorized environments. I do not share corporate data, credentials or environment details.
 
 ## GitHub Analytics

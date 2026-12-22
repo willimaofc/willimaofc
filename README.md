@@ -188,8 +188,6 @@ SIEM, análise de tráfego de rede e testes de segurança em ambientes autorizad
 | Active Directory Lab | Práticas com usuários, DNS, DHCP e GPO | Laboratório pessoal; sem link publicado |
 | Portfólio profissional | Trajetória, competências e projetos | [Visitar](https://wiltonlima.tech) |
 
-Outros projetos: [English Notes](https://github.com/willimaofc/English-Notes).
-
 Os laboratórios são realizados em ambientes próprios ou autorizados. Não compartilho dados, credenciais ou informações de ambientes corporativos.
 
 ## GitHub Analytics
