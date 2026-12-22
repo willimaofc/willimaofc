@@ -224,6 +224,6 @@ Labs are conducted in personal or authorized environments. I do not share corpor
 
 <div align="center">
 
-<img src="./assets/footer.svg?v=tech" width="100%" alt="Learn · Build · Protect"/>
+<img src="./assets/footer-tech.svg" width="100%" alt="Learn · Build · Protect"/>
 
 </div>

@@ -224,6 +224,6 @@ Os laboratórios são realizados em ambientes próprios ou autorizados. Não com
 
 <div align="center">
 
-<img src="./assets/footer.svg?v=tech" width="100%" alt="Learn · Build · Protect"/>
+<img src="./assets/footer-tech.svg" width="100%" alt="Learn · Build · Protect"/>
 
 </div>
