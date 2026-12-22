@@ -2,7 +2,7 @@
 
 <img src="./assets/banner.png" alt="Wilton Lima | Cybersecurity, SecOps, IAM & Automation" width="100%"/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=38BDF8)](https://wiltonlima.de)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=38BDF8)](https://wiltonlima.tech)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge)](https://linkedin.com/in/wil-limaofc)
 [![Email](https://img.shields.io/badge/Email-0D1117?style=for-the-badge)](mailto:contato@wiltonlima.de)
 
@@ -186,7 +186,7 @@ SIEM, network traffic analysis and security testing in authorized environments.
 | Windows Diagnostics | Windows diagnostics using PowerShell | Private repository |
 | Wazuh SIEM Lab | SIEM installation and configuration in a virtual machine | Personal lab; no published link |
 | Active Directory Lab | User management, DNS, DHCP and GPO practice | Personal lab; no published link |
-| Professional portfolio | Background, skills and projects | [Visit](https://wiltonlima.de) |
+| Professional portfolio | Background, skills and projects | [Visit](https://wiltonlima.tech) |
 
 Other projects: [Financial management application](https://app.wiltonlima.de) · [English Notes](https://github.com/willimaofc/English-Notes).
 
@@ -215,7 +215,7 @@ Labs are conducted in personal or authorized environments. I do not share corpor
 <div align="center">
   <table>
     <tr>
-      <td align="center" width="100"><a href="https://wiltonlima.de"><img src="./assets/icons/website.svg" width="38" height="38" alt="Portfolio"/><br/>Portfolio</a></td>
+      <td align="center" width="100"><a href="https://wiltonlima.tech"><img src="./assets/icons/website.svg" width="38" height="38" alt="Portfolio"/><br/>Portfolio</a></td>
       <td align="center" width="100"><a href="https://linkedin.com/in/wil-limaofc"><img src="./assets/icons/linkedin.svg" width="38" height="38" alt="LinkedIn"/><br/>LinkedIn</a></td>
       <td align="center" width="100"><a href="mailto:contato@wiltonlima.de"><img src="./assets/icons/email.svg" width="38" height="38" alt="Email"/><br/>Email</a></td>
       <td align="center" width="100"><a href="https://instagram.com/zx.offsec"><img src="./assets/icons/instagram.svg" width="38" height="38" alt="Instagram"/><br/>Instagram</a></td>
