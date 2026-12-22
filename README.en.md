@@ -218,7 +218,7 @@ Labs are conducted in personal or authorized environments. I do not share corpor
       <td align="center" width="100"><a href="https://wiltonlima.tech"><img src="./assets/icons/website.svg" width="38" height="38" alt="Portfolio"/><br/>Portfolio</a></td>
       <td align="center" width="100"><a href="https://linkedin.com/in/wil-limaofc"><img src="./assets/icons/linkedin.svg" width="38" height="38" alt="LinkedIn"/><br/>LinkedIn</a></td>
       <td align="center" width="100"><a href="mailto:wiltonlima.oficial@outlook.com"><img src="./assets/icons/email.svg" width="38" height="38" alt="Email"/><br/>Email</a></td>
-      <td align="center" width="100"><a href="https://instagram.com/zx.offsec"><img src="./assets/icons/instagram.svg" width="38" height="38" alt="Instagram"/><br/>Instagram</a></td>
+      <td align="center" width="100"><a href="https://instagram.com/wiltonlima.tech"><img src="./assets/icons/instagram.svg" width="38" height="38" alt="Instagram"/><br/>Instagram</a></td>
       <td align="center" width="100"><a href="https://tryhackme.com/p/zx.offsec"><img src="./assets/icons/tryhackme.svg" width="38" height="38" alt="TryHackMe"/><br/>TryHackMe</a></td>
     </tr>
   </table>
