@@ -196,13 +196,13 @@ Os laboratórios são realizados em ambientes próprios ou autorizados. Não com
 
 <div align="center">
   <picture><source media="(prefers-color-scheme: light)" srcset="./assets/analytics/overview-light.svg?v=9b7dc7fb1cff"/><img src="./assets/analytics/overview-dark.svg?v=c2b6f4058b79" width="440" alt="overview"/></picture>
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/analytics/activity-light.svg?v=2f28e6ceb699"/><img src="./assets/analytics/activity-dark.svg?v=e31038fa8f98" width="440" alt="activity"/></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/analytics/activity-light.svg?v=36761c60f76a"/><img src="./assets/analytics/activity-dark.svg?v=63f30d8b6ba9" width="440" alt="activity"/></picture>
   <picture><source media="(prefers-color-scheme: light)" srcset="./assets/analytics/languages-light.svg?v=f89639fed5be"/><img src="./assets/analytics/languages-dark.svg?v=9d011866d3e6" width="440" alt="languages"/></picture>
   <br/>
   <img src="https://komarev.com/ghpvc/?username=willimaofc&amp;label=Profile%20Views&amp;color=0369a1&amp;style=flat-square" alt="Profile views"/>
 </div>
 
-*Última sincronização bem-sucedida: 2026-12-23 13:50 UTC*
+*Última sincronização bem-sucedida: 2026-12-24 13:54 UTC*
 
 <!-- ANALYTICS:END -->
 
